@@ -1,0 +1,52 @@
+# Core build outputs
+**/bin/
+**/obj/
+
+# Python virtual environments
+venv/
+.env/
+.venv/
+
+# IDE / editor
+.vs/
+.vscode/*
+!.vscode/launch.json
+
+# Caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs
+*.log
+
+# Generated artifacts
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+*.ipynb_checkpoints/
+
+# Model & sample large binaries placeholder (track selectively)
+models/*.onnx
+samples/*.jpg
+samples/*.mp4
+DEIMv2.NET/models/*.onnx
+DEIMv2.NET/samples/*.jpg
+DEIMv2.NET/samples/*.mp4
+
+# Ignore ONNX runtime native libs if copied
+*.lib
+*.dll
+runtimes/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Large files (>20MB) handling strategy:
+# 无法直接在 .gitignore 用 size 规则，只能列出已知大文件或通过提交前脚本检测。
+# 可选方案：使用 Git LFS 追踪 *.onnx *.mp4 等
